@@ -1,0 +1,6 @@
+{
+  "name": "OpticPress",
+  "description": "High-performance batch image compressor that targets <1MB while preserving quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Image Compression", "Batch Processing", "ZIP Export"]
+}
